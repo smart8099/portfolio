@@ -5,7 +5,14 @@ const ProjectList = ({ items }) => (
     {items.map((r) => (
       <div key={r.title}>
         <div className="flex flex-wrap items-baseline justify-between gap-2">
-          <h4 className="font-medium text-slate-900">{r.title}</h4>
+          <h4 className="font-medium text-slate-900">
+            {r.title}
+            {r.github && (
+              <a href={r.github} target="_blank" rel="noopener noreferrer" className="link ml-2 text-sm font-normal">
+                code ↗
+              </a>
+            )}
+          </h4>
           <span className="text-sm text-slate-500">{r.course ? `${r.course} · ${r.period}` : r.period}</span>
         </div>
         <p className="mt-1 leading-relaxed">{r.summary}</p>

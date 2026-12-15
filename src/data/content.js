@@ -127,6 +127,7 @@ export const researchProjects = [
   {
     title: 'Diffusion Model from Scratch',
     course: 'CSCI 6379, UTRGV',
+    github: 'https://github.com/smart8099/ddpm-from-scratch',
     period: '2026',
     summary:
       'A DDPM-style denoising U-Net (≤10M params) that generates 64×64 RGB images of a target subject from pure Gaussian noise over a 1,000-step schedule.',

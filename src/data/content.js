@@ -149,7 +149,7 @@ export const researchProjects = [
     metrics: [
       { v: '23.5M', l: 'parameters' },
       { v: '142k', l: 'sentence pairs' },
-      { v: 'BLEU', l: 'evaluation (sacreBLEU)' },
+      { v: '52.4', l: 'BLEU (hidden test)' },
     ],
     dataset: 'EN–ES parallel corpus',
     stack: ['PyTorch', 'sacreBLEU'],

@@ -145,15 +145,16 @@ export const researchProjects = [
     course: 'CSCI 6379, UTRGV',
     period: '2026',
     summary:
-      'An encoder-decoder Transformer built from scratch, with no pretrained weights, for English→Spanish. Includes tokenization and both beam and greedy decoding.',
+      'An encoder-decoder Transformer built from scratch, with no pretrained weights, for English→Spanish. Includes tokenization, beam search with length normalisation, and checkpoint averaging.',
     metrics: [
-      { v: '≤30M', l: 'parameters' },
-      { v: '140k', l: 'sentence pairs' },
+      { v: '23.5M', l: 'parameters' },
+      { v: '142k', l: 'sentence pairs' },
       { v: 'BLEU', l: 'evaluation (sacreBLEU)' },
     ],
     dataset: 'EN–ES parallel corpus',
     stack: ['PyTorch', 'sacreBLEU'],
     accent: 'organ-kidney',
+    github: 'https://github.com/smart8099/transformer-translation-from-scratch',
   },
 ];
 

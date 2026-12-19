@@ -111,6 +111,22 @@ export const publications = [
 
 export const researchProjects = [
   {
+    title: 'Robustness or Shortcut Removal? Augmentation Gains in AI-Generated Image Detection',
+    with: 'Aliyah Oyekade',
+    github: 'https://github.com/smart8099/genimage-shortcut-audit-',
+    period: '2026',
+    summary:
+      'Do augmentations really make AI-generated image detectors robust, or do they just remove a dataset shortcut? In GenImage every real image is a JPEG and every generated image is a PNG. We audited the dataset, built a matched JPEG-controlled version, and trained 72 detectors (fine-tuned ResNet-18, and linear probes on frozen CLIP and DINOv2) to separate shortcut removal from genuine robustness. Under mild compression 96% of the JPEG-augmentation gain was the shortcut; under strong compression the gain was real.',
+    metrics: [
+      { v: '72', l: 'detectors trained' },
+      { v: '0.96', l: 'shortcut fraction (JPEG Q95)' },
+      { v: '−10.2 pts', l: 'CLIP accuracy on re-encoded fakes' },
+    ],
+    dataset: 'GenImage SD v1.4 (320k images) + 7 unseen generators',
+    stack: ['PyTorch', 'CLIP', 'DINOv2', 'Slurm'],
+    accent: 'organ-liver',
+  },
+  {
     title: 'Skin Lesion Segmentation',
     period: '2025',
     summary:

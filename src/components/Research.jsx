@@ -13,7 +13,7 @@ const ProjectList = ({ items }) => (
               </a>
             )}
           </h4>
-          <span className="text-sm text-slate-500">{r.course ? `${r.course} · ${r.period}` : r.period}</span>
+          <span className="text-sm text-slate-500">{[r.with && `with ${r.with}`, r.course, r.period].filter(Boolean).join(' · ')}</span>
         </div>
         <p className="mt-1 leading-relaxed">{r.summary}</p>
         <p className="mt-1 text-sm text-slate-600">

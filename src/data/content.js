@@ -146,11 +146,11 @@ export const researchProjects = [
     github: 'https://github.com/smart8099/ddpm-from-scratch',
     period: '2026',
     summary:
-      'A DDPM-style denoising U-Net (≤10M params) that generates 64×64 RGB images of a target subject from pure Gaussian noise over a 1,000-step schedule.',
+      'A DDPM-style denoising U-Net (≤10M params) that generates 64×64 RGB images of a target subject (goats) from pure Gaussian noise over a 1,000-step schedule. It scored FID 5.6 on the course\'s hidden test images (grade A).',
     metrics: [
       { v: '≤10M', l: 'parameters' },
       { v: '1000', l: 'noise steps' },
-      { v: 'FID', l: 'evaluation' },
+      { v: '5.6', l: 'FID (hidden test)' },
     ],
     dataset: '~9k train / 1k val images',
     stack: ['PyTorch', 'DDPM', 'Colab'],
